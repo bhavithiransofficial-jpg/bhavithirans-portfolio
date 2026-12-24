@@ -3,7 +3,7 @@
 
 @font-face {
     font-family: "Anek Latin";
-    src: url("fonts/anek-latin.woff2") format("woff2");
+    src: url("anek-latin.woff2") format("woff2");
     font-weight: 100 800;
     font-stretch: 75% 125%;
     font-display: swap;
