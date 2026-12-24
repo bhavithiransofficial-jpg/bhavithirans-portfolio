@@ -1,1368 +1,319 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Bhavithiran S | MCA Student | Portfolio</title>
-
-    <meta name="description"
-        content="Official Portfolio of Bhavithiran S - MCA Student, Machine Learning Enthusiast, and Aspiring Software Engineer.">
-
-    <meta name="keywords"
-        content="Bhavithiran, MCA, Machine Learning, Python, Portfolio, Software Engineer, AI, Data Science">
-
+    <title>Bhavithiran S | Python, Machine Learning and Web Developer</title>
+    <meta name="description" content="Portfolio of Bhavithiran S, an MCA student and published researcher who builds machine learning and Django web applications in Python.">
     <meta name="author" content="Bhavithiran S">
+    <link rel="canonical" href="https://bhavithiransofficial-jpg.github.io/bhavithirans-portfolio/">
 
+    <!-- Preview card shown when the link is shared on LinkedIn or WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bhavithiran S | Python, Machine Learning and Web Developer">
+    <meta property="og:description" content="MCA student and published researcher. Try two of my projects right on the page.">
+    <meta property="og:url" content="https://bhavithiransofficial-jpg.github.io/bhavithirans-portfolio/">
+    <meta property="og:image" content="https://bhavithiransofficial-jpg.github.io/bhavithirans-portfolio/images/share-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="images/profile.webp" as="image" type="image/webp">
+    <link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
+    <!-- Apply the saved theme before the page paints -->
+    <script>
+        (function (root) {
+            try { if (localStorage.getItem("theme") === "dark") root.classList.add("dark"); } catch (e) {}
+            // Animate only if the visitor allows motion. Show everything if script.js doesn't load.
+            if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+                root.classList.add("motion");
+                setTimeout(function () { if (!window.siteReady) root.classList.remove("motion"); }, 4000);
+            }
+        })(document.documentElement);
+    </script>
 </head>
-
 <body>
 
-    <!-- ========================= -->
-    <!-- Header -->
-    <!-- ========================= -->
+<!-- Icons used across the page -->
+<svg class="sprite" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 16 16"><path d="M1.2 0C.5 0 0 .5 0 1.1v13.8C0 15.500.5 16 1.200 16h13.600c.7 0 1.200-.5 1.200-1.100V1.100C16 .5 15.500 0 14.800 0H1.200Zm3.700 13.400H2.500V6.200h2.400v7.200ZM3.700 5.200a1.250 1.250 0 1 1 0-2.500 1.250 1.250 0 0 1 0 2.500Zm9.900 8.200h-2.400V9.400c0-1-.4-1.700-1.200-1.700-.7 0-1.100.4-1.300.9v4.800H6.300V6.200h2.400v1c.3-.5.9-1.200 2.200-1.200 1.600 0 2.700 1 2.700 3.200v4.200Z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 16 16"><path d="M6 .3a7.200 7.200 0 0 0 9.300 9.600A7.900 7.900 0 1 1 6 .3Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 16 16"><circle cx="8" cy="8" r="3.400"/><path d="M8 .5v2M8 13.500v2M.5 8h2M13.500 8h2M2.700 2.700l1.400 1.400M11.900 11.900l1.400 1.400M13.300 2.700l-1.400 1.400M4.100 11.900l-1.400 1.400" stroke="currentColor" stroke-width="1.500" stroke-linecap="round" fill="none"/></symbol>
+</svg>
 
-    <header>
+<a class="skip" href="#main">Skip to content</a>
 
-        <nav class="navbar">
+<header class="site-header">
+    <div class="wrap bar">
+        <a class="brand" href="#home">Bhavithiran S</a>
 
-            <div class="logo">
-                Bhavithiran<span>.</span>
-            </div>
-
-            <ul class="nav-links">
-
-                <li><a href="#home">Home</a></li>
-
-                <li><a href="#about">About</a></li>
-
-                <li><a href="#education">Education</a></li>
-
-                <li><a href="#skills">Skills</a></li>
-
-                <li><a href="#projects">Projects</a></li>
-
-                <li><a href="#certifications">Certifications</a></li>
-
-                <li><a href="#achievements">Achievements</a></li>
-
-                <li><a href="#contact">Contact</a></li>
-
-            </ul>
-
-            <div class="theme-toggle">
-
-                <i class="fas fa-moon"></i>
-
-            </div>
-
-            <div class="menu-btn">
-
-                <i class="fas fa-bars"></i>
-
-            </div>
-
+        <nav id="menu" class="menu" aria-label="Main">
+            <a href="#research">Research</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
         </nav>
 
-    </header>
+        <div class="bar-tools">
+            <button id="theme" class="icon-btn" type="button" aria-label="Switch to dark mode">
+                <svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg>
+                <svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg>
+            </button>
+            <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        </div>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
 
-    <!-- ========================= -->
-    <!-- Hero Section -->
-    <!-- ========================= -->
+<main id="main">
 
+    <!-- ============ Introduction ============ -->
     <section class="hero" id="home">
-
-        <div class="hero-content">
-
+        <div class="photo"><img src="images/profile.webp" width="954" height="960" alt="Bhavithiran S in a navy suit and red tie, looking to the side" fetchpriority="high"></div>
+        <div class="lapel navy" aria-hidden="true"></div>
+        <div class="lapel red" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+            <h1>Bhavithiran S</h1>
             <div class="hero-text">
-
-                <p class="intro">
-
-                    Hello, I'm
-
-                </p>
-
-                <h1>
-
-                    Bhavithiran S
-
-                </h1>
-
-                <h2>
-
-                    <span id="typing"></span>
-
-                </h2>
-
-                <p class="hero-description">
-
-                    Motivated MCA student passionate about Machine Learning,
-                    Artificial Intelligence, Cloud Computing and Software
-                    Engineering. I enjoy transforming real-world challenges
-                    into practical, scalable and intelligent software
-                    solutions through continuous learning and innovation.
-
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="documents/Resume.pdf"
-                        class="btn primary-btn"
-                        download>
-
-                        <i class="fas fa-download"></i>
-
-                        Download Resume
-
-                    </a>
-
-                    <a href="#contact"
-                        class="btn secondary-btn">
-
-                        Contact Me
-
-                    </a>
-
+                <p class="lead">I build machine learning and web applications in Python.</p>
+                <p class="hero-note">MCA student at PSG College of Arts and Science, published researcher, and intern at Petals Automation.</p>
+                <div class="actions">
+                    <a class="btn light" href="documents/Resume.pdf" download="Bhavithiran-S-Resume.pdf">Download resume</a>
+                    <a class="btn ghost" href="#projects">Try my projects</a>
                 </div>
-
-                <div class="social-icons">
-
-                    <a href="mailto:bhavithiransofficial@gmail.com">
-
-                        <i class="fas fa-envelope"></i>
-
-                    </a>
-
-                    <a href="https://github.com/bhavithiransofficial-jp"
-                        target="_blank">
-
-                        <i class="fab fa-github"></i>
-
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/bhavithiran-s-1b41192b6"
-                        target="_blank">
-
-                        <i class="fab fa-linkedin"></i>
-
-                    </a>
-
+                <div class="profiles">
+                    <a href="https://github.com/bhavithiransofficial-jpg" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+                    <a href="https://www.linkedin.com/in/bhavithiran-s-1b41192b6" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
                 </div>
-
             </div>
-
-            <div class="hero-image">
-
-                <div class="image-wrapper">
-
-                    <img src="images/Profile.jpg"
-                        alt="Bhavithiran S">
-
-                </div>
-
-            </div>
-
         </div>
-
     </section>
 
-    <!-- ========================= -->
-    <!-- About -->
-    <!-- ========================= -->
-
-    <section id="about" class="section">
-
-        <div class="section-header">
-
-            <h2>
-
-                About Me
-
-            </h2>
-
-            <div class="underline"></div>
-
+    <!-- ============ Published research ============ -->
+    <section class="research" id="research">
+        <div class="wrap">
+            <div class="research-grid">
+                <div>
+                    <h2>Mental Health Detection using Advanced Machine Learning</h2>
+                    <p class="cite">My published paper, written with my mentors Dr. Nithyanandh S and Dr. Anita Sofia V S. International Journal of Scientific Research in Science, Engineering and Technology, volume 13, issue 5, September to October 2026.</p>
+                    <p>It presents MindScope Lab, a web app that takes 14 details about a student, such as sleep, stress and support, and sorts the profile into a lower or higher risk pattern. I trained a Random Forest model on 30,000 synthetic student records and built it into a Flask app.</p>
+                    <p class="caveat">The data is synthetic and the app is an academic demonstration. It is not a medical or diagnostic tool.</p>
+                    <div class="actions">
+                        <a class="btn light" href="https://doi.org/10.32628/IJSRSET2613521" target="_blank" rel="noopener">Read the paper</a>
+                        <a class="btn ghost" href="https://github.com/bhavithiransofficial-jpg/Mental-Health-Detector---MindScope-Lab" target="_blank" rel="noopener">View the code</a>
+                    </div>
+                </div>
+                <figure>
+                    <div class="dots" role="img" aria-label="100 dots, 97 white and 3 red"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="miss"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="miss"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="miss"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                    <figcaption><strong>About 97 in every 100</strong> unseen synthetic profiles were sorted correctly. Test accuracy was 96.92%.</figcaption>
+                </figure>
+            </div>
         </div>
-
-        <div class="about-container">
-
-            <div class="about-text">
-
-                <p>
-
-                    I am <strong>Bhavithiran S</strong>, currently pursuing
-                    a <strong>Master of Computer Applications (MCA)</strong>
-                    at <strong>PSG College of Arts and Science,
-                    Coimbatore</strong>.
-
-                </p>
-
-                <p>
-
-                    My academic journey began with a Bachelor of Commerce
-                    with Computer Applications, providing me with a unique
-                    blend of business knowledge and technical understanding.
-                    This interdisciplinary background enables me to approach
-                    software solutions with both analytical thinking and a
-                    business-oriented perspective.
-
-                </p>
-
-                <p>
-
-                    I have developed foundational knowledge in
-                    <strong>Python, Java, Machine Learning,
-                    SQL, Data Structures, Business Intelligence,
-                    and Cloud Computing</strong>.
-                    I continuously enhance my skills by working on practical
-                    projects, earning industry certifications, and exploring
-                    emerging technologies.
-
-                </p>
-
-                <p>
-
-                    My career goal is to become a
-                    <strong>Software Engineer</strong> or
-                    <strong>Machine Learning Engineer</strong>,
-                    contributing to innovative, scalable, and
-                    data-driven applications that solve meaningful
-                    real-world problems.
-
-                </p>
-
-            </div>
-
-            <div class="about-info">
-
-                <div class="info-card">
-
-                    <i class="fas fa-user-graduate"></i>
-
-                    <h3>Education</h3>
-
-                    <p>MCA Student</p>
-
-                </div>
-
-                <div class="info-card">
-
-                    <i class="fas fa-code"></i>
-
-                    <h3>Specialization</h3>
-
-                    <p>Machine Learning & Software Development</p>
-
-                </div>
-
-                <div class="info-card">
-
-                    <i class="fas fa-location-dot"></i>
-
-                    <h3>Location</h3>
-
-                    <p>Madurai, Tamil Nadu</p>
-
-                </div>
-
-                <div class="info-card">
-
-                    <i class="fas fa-language"></i>
-
-                    <h3>Languages</h3>
-
-                    <p>Tamil • English • Hindi</p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-        <!-- ========================= -->
-    <!-- Education -->
-    <!-- ========================= -->
-
-    <section id="education" class="section">
-
-        <div class="section-header">
-
-            <h2>Education</h2>
-
-            <div class="underline"></div>
-
-        </div>
-
-        <div class="timeline">
-
-            <!-- MCA -->
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-year">
-
-                        2025 - 2027 (Present)
-
-                    </span>
-
-                    <h3>
-
-                        Master of Computer Applications (MCA)
-
-                    </h3>
-
-                    <h4>
-
-                        PSG College of Arts and Science,
-                        Coimbatore
-
-                    </h4>
-
-                    <p>
-
-                        Bharathiyar University
-
-                    </p>
-
-                    <p>
-
-                        Current Semester :
-                        III
-
-                    </p>
-
-                    <p>
-
-                        Current Percentage :
-                        <strong>81.9%</strong>
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- UG -->
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-year">
-
-                        Completed
-
-                    </span>
-
-                    <h3>
-
-                        Bachelor of Commerce with
-                        Computer Applications
-
-                    </h3>
-
-                    <h4>
-
-                        Arul Anandar College
-
-                    </h4>
-
-                    <p>
-
-                        Madurai Kamaraj University
-
-                    </p>
-
-                    <p>
-
-                        CGPA :
-                        <strong>7.8</strong>
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- HSC -->
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-year">
-
-                        2020 - 2021
-
-                    </span>
-
-                    <h3>
-
-                        Higher Secondary (CBSE)
-
-                    </h3>
-
-                    <h4>
-
-                        Velammal Vidyalaya,
-                        Viraganoor,
-                        Madurai
-
-                    </h4>
-
-                    <p>
-
-                        Percentage :
-                        <strong>74.4%</strong>
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- SSLC -->
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-year">
-
-                        2018 - 2019
-
-                    </span>
-
-                    <h3>
-
-                        Secondary School (CBSE)
-
-                    </h3>
-
-                    <h4>
-
-                        Swami Vivekananda
-                        Vidya Mandir
-
-                    </h4>
-
-                    <p>
-
-                        Percentage :
-                        <strong>59%</strong>
-
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
     </section>
 
-    <!-- ========================= -->
-    <!-- Skills -->
-    <!-- ========================= -->
+    <!-- ============ Projects ============ -->
+    <section class="section wrap" id="projects">
+        <h2>Two projects you can try here</h2>
 
-    <section id="skills" class="section">
+        <article class="demo" id="loan">
+            <div class="project-text">
+                <h3>Loan EMI Calculator</h3>
+                <p>Move the sliders. This is the same formula my Django app uses to work out a monthly instalment.</p>
+                <p>The full app adds user accounts, a month-by-month schedule, loan comparison, eligibility and prepayment checks, PDF and Excel export, and a REST API.</p>
+                <p class="stack">Python, Django, PostgreSQL, HTML, CSS</p>
+                <a class="text-link" href="https://github.com/bhavithiransofficial-jpg/Loan-EMI-Calculator-Django" target="_blank" rel="noopener">View the Loan EMI Calculator code</a>
+            </div>
+            <form class="panel calc" onsubmit="return false">
+                <div class="sliders">
+                    <label for="amt">Loan amount <output id="amt-out" for="amt"></output></label>
+                    <input id="amt" type="range" min="100000" max="5000000" step="50000" value="1200000">
+                    <label for="rate">Interest per year <output id="rate-out" for="rate"></output></label>
+                    <input id="rate" type="range" min="5" max="18" step="0.1" value="9.1">
+                    <label for="yrs">Time to repay <output id="yrs-out" for="yrs"></output></label>
+                    <input id="yrs" type="range" min="1" max="30" step="1" value="10">
+                </div>
+                <div class="emi">
+                    <p>You pay each month</p>
+                    <p class="emi-value" id="emi"></p>
+                    <p class="sr" id="emi-live" aria-live="polite"></p>
+                </div>
+                <div class="bars" id="bars" role="img"></div>
+                <div class="legend">
+                    <p><i class="key-p"></i>Loan repaid <strong id="tot-p"></strong></p>
+                    <p><i class="key-i"></i>Interest <strong id="tot-i"></strong></p>
+                </div>
+            </form>
+        </article>
 
-        <div class="section-header">
+        <article class="demo flip" id="faq">
+            <div class="project-text">
+                <h3>College FAQ Chatbot</h3>
+                <p>Ask it about campus placements in your own words. It finds the closest of 25 known questions using TF-IDF and cosine similarity.</p>
+                <p>If nothing is close enough, it says so instead of guessing. The original is a Flask app; this version runs entirely in your browser.</p>
+                <p class="stack">Python, Flask, scikit-learn, JavaScript</p>
+                <a class="text-link" href="https://github.com/bhavithiransofficial-jpg/College_FAQ_Chatbox" target="_blank" rel="noopener">View the College FAQ Chatbot code</a>
+            </div>
+            <div class="panel chat">
+                <div class="log" id="log" role="log" aria-live="polite" tabindex="0" aria-label="Chat messages"></div>
+                <div class="suggest" id="suggest">
+                    <button type="button">Who is eligible for placements?</button>
+                    <button type="button">How do I prepare for a technical interview?</button>
+                    <button type="button">What should I wear?</button>
+                </div>
+                <form class="ask" id="ask">
+                    <label class="sr" for="q">Your question</label>
+                    <input id="q" type="text" placeholder="Ask about placements" autocomplete="off" maxlength="200">
+                    <button class="btn solid" type="submit">Ask</button>
+                </form>
+            </div>
+        </article>
 
-            <h2>
-
-                Technical Skills
-
-            </h2>
-
-            <div class="underline"></div>
-
+        <h3 class="also">Also built</h3>
+        <div class="ledger">
+            <div class="row">
+                <p class="when">July 2026</p>
+                <div>
+                    <h3>Smart Machine Health Monitoring System</h3>
+                    <p>Group project. I was the machine learning developer, working on model training and prediction with Python, pandas, NumPy and scikit-learn.</p>
+                </div>
+            </div>
+            <div class="row">
+                <p class="when">June 2026</p>
+                <div>
+                    <h3>This website</h3>
+                    <p>Plain HTML, CSS and JavaScript, with no frameworks. <a href="https://github.com/bhavithiransofficial-jpg/bhavithirans-portfolio" target="_blank" rel="noopener">See the source</a></p>
+                </div>
+            </div>
         </div>
-
-        <div class="skills-grid">
-
-            <div class="skill-category">
-
-                <h3>
-
-                    Programming Languages
-
-                </h3>
-
-                <div class="skill-tags">
-
-                    <span>C</span>
-
-                    <span>C++</span>
-
-                    <span>Java</span>
-
-                    <span>Python</span>
-
-                </div>
-
-            </div>
-
-            <div class="skill-category">
-
-                <h3>
-
-                    Business Intelligence
-
-                </h3>
-
-                <div class="skill-tags">
-
-                    <span>Power BI</span>
-
-                    <span>Tableau</span>
-
-                </div>
-
-            </div>
-
-            <div class="skill-category">
-
-                <h3>
-
-                    Development Tools
-
-                </h3>
-
-                <div class="skill-tags">
-
-                    <span>VS Code</span>
-
-                    <span>Google Colab</span>
-
-                    <span>PyCharm</span>
-
-                    <span>Git</span>
-
-                    <span>GitHub</span>
-
-                </div>
-
-            </div>
-
-            <div class="skill-category">
-
-                <h3>
-
-                    Core Concepts
-
-                </h3>
-
-                <div class="skill-tags">
-
-                    <span>Data Structures</span>
-
-                    <span>Algorithms</span>
-
-                    <span>Advanced Java</span>
-
-                    <span>Networking</span>
-
-                    <span>Problem Solving</span>
-
-                </div>
-
-            </div>
-
-        </div>
-
     </section>
 
-    <!-- ========================= -->
-    <!-- Tools & Technologies -->
-    <!-- ========================= -->
-
-    <section id="tools" class="section">
-
-        <div class="section-header">
-
-            <h2>
-
-                Tools & Technologies
-
-            </h2>
-
-            <div class="underline"></div>
-
+    <!-- ============ Experience ============ -->
+    <section class="section wrap" id="experience">
+        <h2>Experience</h2>
+        <div class="ledger">
+            <div class="row">
+                <p class="when">Current</p>
+                <div>
+                    <h3>Intern, Petals Automation</h3>
+                    <p>Internship at an educational robotics, IoT and AI company in Madurai.</p>
+                    <!-- TO ADD: your exact role, start date and what you work on, for example:
+                    <ul>
+                        <li>What you built</li>
+                        <li>Which tools you used</li>
+                    </ul>
+                    -->
+                </div>
+            </div>
+            <div class="row">
+                <p class="when">February to March</p>
+                <div>
+                    <h3>Machine Learning Intern, NoviTech R&amp;D Limited</h3>
+                    <p>One-month internship.</p>
+                </div>
+            </div>
+            <div class="row">
+                <p class="when">February to March</p>
+                <div>
+                    <h3>Artificial Intelligence Intern, NoviTech R&amp;D Limited</h3>
+                    <p>One-month internship.</p>
+                </div>
+            </div>
         </div>
-
-        <div class="tech-grid">
-
-            <div class="tech-card">
-
-                <i class="fab fa-python"></i>
-
-                <h4>Python</h4>
-
-            </div>
-
-            <div class="tech-card">
-
-                <i class="fab fa-java"></i>
-
-                <h4>Java</h4>
-
-            </div>
-
-            <div class="tech-card">
-
-                <i class="fas fa-database"></i>
-
-                <h4>SQL</h4>
-
-            </div>
-
-            <div class="tech-card">
-
-                <i class="fab fa-git-alt"></i>
-
-                <h4>Git</h4>
-
-            </div>
-
-            <div class="tech-card">
-
-                <i class="fab fa-github"></i>
-
-                <h4>GitHub</h4>
-
-            </div>
-
-            <div class="tech-card">
-
-                <i class="fas fa-chart-line"></i>
-
-                <h4>Power BI</h4>
-
-            </div>
-
-            <div class="tech-card">
-
-                <i class="fas fa-chart-bar"></i>
-
-                <h4>Tableau</h4>
-
-            </div>
-
-            <div class="tech-card">
-
-                <i class="fas fa-code"></i>
-
-                <h4>VS Code</h4>
-
-            </div>
-
-        </div>
-
     </section>
 
-    <!-- ========================= -->
-    <!-- Relevant Coursework -->
-    <!-- ========================= -->
-
-    <section id="coursework" class="section">
-
-        <div class="section-header">
-
-            <h2>
-
-                Relevant Coursework
-
-            </h2>
-
-            <div class="underline"></div>
-
+    <!-- ============ Skills ============ -->
+    <section class="section wrap" id="skills">
+        <h2>From commerce to code</h2>
+        <div class="about">
+            <p>My first degree was in commerce with computer applications. Then I moved into software with an MCA. That background helps me understand the business problem before I write the code.</p>
+            <p>I'm looking for internships and placements in software development, machine learning and data analytics. I speak Tamil, English and Hindi.</p>
         </div>
-
-        <div class="coursework-grid">
-
-            <div class="course-card">
-
-                Data Structures & Algorithms
-
-            </div>
-
-            <div class="course-card">
-
-                Advanced Java
-
-            </div>
-
-            <div class="course-card">
-
-                Machine Learning
-
-            </div>
-
-            <div class="course-card">
-
-                Artificial Intelligence
-
-            </div>
-
-            <div class="course-card">
-
-                Database Management Systems
-
-            </div>
-
-            <div class="course-card">
-
-                Computer Networks
-
-            </div>
-
-            <div class="course-card">
-
-                Python Programming
-
-            </div>
-
-            <div class="course-card">
-
-                Business Intelligence
-
-            </div>
-
-            <div class="course-card">
-
-                Problem Solving
-
-            </div>
-
-            <div class="course-card">
-
-                Cloud Computing
-
-            </div>
-
-        </div>
-
-    </section>
-        <!-- ========================= -->
-    <!-- Featured Project -->
-    <!-- ========================= -->
-
-    <section id="projects" class="section">
-
-        <div class="section-header">
-
-            <h2>Featured Project</h2>
-
-            <div class="underline"></div>
-
-        </div>
-
-        <div class="project-card">
-
-            <div class="project-content">
-
-                <div class="project-badge">
-
-                    Machine Learning Project
-
-                </div>
-
-                <h2>
-
-                    Mental Health Detection using Advanced Machine Learning
-                    on Student Mental Health Data
-
-                </h2>
-
-                <p>
-
-                    Developed an intelligent machine learning system that
-                    identifies and classifies different mental health
-                    conditions among students using academic,
-                    lifestyle and psychological information.
-
-                </p>
-
-                <p>
-
-                    The project includes data preprocessing,
-                    exploratory data analysis (EDA),
-                    feature engineering,
-                    Natural Language Processing (NLP),
-                    model building,
-                    hyperparameter tuning and performance evaluation
-                    for accurate multi-class classification.
-
-                </p>
-
-                <h3>My Responsibilities</h3>
-
-                <ul class="project-list">
-
-                    <li>Designed and implemented the complete machine learning pipeline.</li>
-
-                    <li>Performed data cleaning, preprocessing and feature engineering.</li>
-
-                    <li>Conducted Exploratory Data Analysis (EDA).</li>
-
-                    <li>Implemented NLP using TF-IDF and NLTK.</li>
-
-                    <li>Developed and compared multiple ML classification models.</li>
-
-                    <li>Tuned hyperparameters to improve prediction accuracy.</li>
-
-                    <li>Evaluated models using Accuracy, Precision, Recall, F1-Score and Confusion Matrix.</li>
-
-                    <li>Generated reports and visualizations.</li>
-
-                    <li>Prepared complete project documentation.</li>
-
-                </ul>
-
-                <h3>Technology Stack</h3>
-
-                <div class="tech-stack">
-
-                    <span>Python</span>
-
-                    <span>Scikit-Learn</span>
-
-                    <span>Pandas</span>
-
-                    <span>NumPy</span>
-
-                    <span>NLTK</span>
-
-                    <span>TF-IDF</span>
-
-                    <span>Matplotlib</span>
-
-                    <span>Git</span>
-
-                    <span>VS Code</span>
-
-                </div>
-
-                <div class="project-buttons">
-
-                    <a href="#contact" class="btn primary-btn">
-
-                        Request Project
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
+        <dl class="skills">
+            <div><dt>Languages</dt><dd>Python, Java, SQL, JavaScript, HTML, CSS</dd></div>
+            <div><dt>Machine learning</dt><dd>scikit-learn, pandas, NumPy</dd></div>
+            <div><dt>Web and databases</dt><dd>Django, Flask, PostgreSQL</dd></div>
+            <div><dt>Business intelligence</dt><dd>Power BI, Tableau, Microsoft Excel</dd></div>
+            <div><dt>Tools</dt><dd>Git, GitHub, VS Code, Google Colab</dd></div>
+            <div><dt>Also studied</dt><dd>React, Node.js, MongoDB</dd></div>
+        </dl>
     </section>
 
-    <!-- ========================= -->
-    <!-- Certifications -->
-    <!-- ========================= -->
+    <!-- ============ Education ============ -->
+    <section class="section wrap" id="education">
+        <h2>Education</h2>
+        <div class="ledger">
+            <div class="row">
+                <p class="when">2025 to 2027</p>
+                <div>
+                    <h3>Master of Computer Applications</h3>
+                    <p>PSG College of Arts and Science, Coimbatore</p>
+                </div>
+                <p class="mark">82%<span>so far</span></p>
+            </div>
+            <div class="row">
+                <p class="when">2022 to 2025</p>
+                <div>
+                    <h3>Bachelor of Commerce with Computer Applications</h3>
+                    <p>Arul Anandar College</p>
+                </div>
+                <p class="mark">76%</p>
+            </div>
+        </div>
+    </section>
 
-    <section id="certifications" class="section">
-
-        <div class="section-header">
-
+    <!-- ============ Certifications and activities ============ -->
+    <section class="section wrap split" id="more">
+        <div>
             <h2>Certifications</h2>
-
-            <div class="underline"></div>
-
+            <ul class="plain">
+                <li><strong>Agile Framework</strong>Simplilearn SkillUp, August 2026</li>
+                <li><strong>Full Stack React with Advanced Concepts</strong>Infosys Springboard, August 2026</li>
+                <li><strong>Node.js Case Study: Movie App with MongoDB</strong>Infosys Springboard, August 2026</li>
+                <li><strong>Master Class in Data Analytics</strong>NoviTech R&amp;D Limited, March 2026</li>
+                <li><strong>JavaScript</strong>Infosys Springboard, January 2026</li>
+                <li><strong>Honors Diploma in Computer Application</strong>CSC Pvt. Ltd., April 2025</li>
+                <li><strong>Python for Data Science</strong>NPTEL</li>
+                <li><strong>Young Professional</strong>TCS iON</li>
+            </ul>
         </div>
-
-        <div class="certificate-grid">
-
-            <div class="certificate-card">
-
-                <i class="fas fa-chart-line"></i>
-
-                <h3>Master Class in Data Analytics</h3>
-
-                <p>NoviTech R&D Limited</p>
-
-                <span>February–March 2026</span>
-
-            </div>
-
-            <div class="certificate-card">
-
-                <i class="fas fa-brain"></i>
-
-                <h3>Artificial Intelligence Internship</h3>
-
-                <p>NoviTech R&D Limited</p>
-
-                <span>1 Month Internship</span>
-
-            </div>
-
-            <div class="certificate-card">
-
-                <i class="fas fa-robot"></i>
-
-                <h3>Machine Learning Internship</h3>
-
-                <p>NoviTech R&D Limited</p>
-
-                <span>1 Month Internship</span>
-
-            </div>
-
-            <div class="certificate-card">
-
-                <i class="fas fa-laptop-code"></i>
-
-                <h3>Honors Diploma in Computer Application</h3>
-
-                <p>CSC Pvt. Ltd.</p>
-
-                <span>2024 – 2025</span>
-
-            </div>
-
-            <div class="certificate-card">
-
-                <i class="fab fa-js-square"></i>
-
-                <h3>JavaScript Course</h3>
-
-                <p>Infosys Springboard</p>
-
-                <span>January 2026</span>
-
-            </div>
-
+        <div>
+            <h2>Beyond coursework</h2>
+            <ul class="plain">
+                <li><strong>Karate</strong>Goju-Ryu, Brown Belt III</li>
+                <li><strong>National Service Scheme</strong>Volunteer during my undergraduate degree</li>
+                <li><strong>Campus to Corporate</strong>Three-day training at Arul Anandar College with MakeIntern and E-Cell IIM Calcutta, February 2024</li>
+                <li><strong>Outbound training</strong>Vanaprastha Nature Camp, February 2026</li>
+            </ul>
         </div>
-
     </section>
+</main>
 
-    <!-- ========================= -->
-    <!-- Activities & Achievements -->
-    <!-- ========================= -->
-
-    <section id="achievements" class="section">
-
-        <div class="section-header">
-
-            <h2>
-
-                Activities & Achievements
-
-            </h2>
-
-            <div class="underline"></div>
-
+<!-- ============ Contact ============ -->
+<footer class="contact" id="contact">
+    <div class="wrap">
+        <h2>Have a role or project in mind? Write to me.</h2>
+        <a class="email" href="mailto:bhavithiransofficial@gmail.com">bhavithiransofficial@gmail.com</a>
+        <div class="actions">
+            <button id="copy" class="btn light" type="button" data-email="bhavithiransofficial@gmail.com">Copy email address</button>
+            <a class="btn ghost" href="documents/Resume.pdf" download="Bhavithiran-S-Resume.pdf">Download resume</a>
         </div>
-
-        <div class="achievement-grid">
-
-            <div class="achievement-card">
-
-                <i class="fas fa-campground"></i>
-
-                <h3>
-
-                    Outbound Training
-
-                </h3>
-
-                <p>
-
-                    Participated in Outbound Training
-                    conducted by Vanaprastha Nature Camp
-                    (16 February 2026).
-
-                </p>
-
+        <div class="foot">
+            <p>Madurai, Tamil Nadu, India</p>
+            <div class="profiles">
+                <a href="https://github.com/bhavithiransofficial-jpg" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+                <a href="https://www.linkedin.com/in/bhavithiran-s-1b41192b6" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
             </div>
-
-            <div class="achievement-card">
-
-                <i class="fas fa-hands-helping"></i>
-
-                <h3>
-
-                    NSS Volunteer
-
-                </h3>
-
-                <p>
-
-                    Active National Service Scheme (NSS)
-                    Volunteer during Undergraduate studies.
-
-                </p>
-
-            </div>
-
-            <div class="achievement-card">
-
-                <i class="fas fa-medal"></i>
-
-                <h3>
-
-                    Karate
-
-                </h3>
-
-                <p>
-
-                    Goju-Ryu Karate
-
-                    <br>
-
-                    Brown Belt - III
-
-                </p>
-
-            </div>
-
-            <div class="achievement-card">
-
-                <i class="fas fa-users"></i>
-
-                <h3>
-
-                    Campus To Corporate
-
-                </h3>
-
-                <p>
-
-                    Successfully completed the
-                    3-Day Campus to Corporate Training Program
-                    organized by Arul Anandar College
-                    in association with
-                    MakeIntern B-Plan Championship
-                    and E-Cell IIM Calcutta.
-
-                </p>
-
-            </div>
-
+            <p>© 2026 Bhavithiran S</p>
         </div>
-
-    </section>
-
-    <!-- ========================= -->
-    <!-- Career Objective -->
-    <!-- ========================= -->
-
-    <section id="objective" class="section">
-
-        <div class="section-header">
-
-            <h2>
-
-                Career Objective
-
-            </h2>
-
-            <div class="underline"></div>
-
-        </div>
-
-        <div class="objective-card">
-
-            <p>
-
-                Motivated and detail-oriented MCA student with a
-                strong foundation in Python, SQL, Machine Learning,
-                and MLOps, seeking a Software Engineer or Machine
-                Learning Engineer role where I can apply my
-                technical skills to develop scalable,
-                data-driven solutions.
-
-            </p>
-
-            <p>
-
-                I am eager to contribute to innovative projects,
-                continuously expand my knowledge,
-                and grow as a technology professional while
-                delivering high-quality software and
-                intelligent machine learning applications.
-
-            </p>
-
-        </div>
-
-    </section>
-
-        <!-- ========================= -->
-    <!-- Contact -->
-    <!-- ========================= -->
-
-    <section id="contact" class="section">
-
-        <div class="section-header">
-
-            <h2>Get In Touch</h2>
-
-            <div class="underline"></div>
-
-        </div>
-
-        <div class="contact-wrapper">
-
-            <!-- Left Side -->
-
-            <div class="contact-info">
-
-                <h3>
-
-                    Let's Connect
-
-                </h3>
-
-                <p>
-
-                    I am actively seeking internship and placement
-                    opportunities in Software Development,
-                    Machine Learning, Artificial Intelligence,
-                    Data Analytics and Cloud Computing.
-
-                    Feel free to contact me for collaborations,
-                    projects or career opportunities.
-
-                </p>
-
-                <div class="contact-item">
-
-                    <i class="fas fa-envelope"></i>
-
-                    <div>
-
-                        <h4>Email</h4>
-
-                        <a href="mailto:bhavithiransofficial@gmail.com">
-
-                            bhavithiransofficial@gmail.com
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="contact-item">
-
-                    <i class="fas fa-location-dot"></i>
-
-                    <div>
-
-                        <h4>Location</h4>
-
-                        <p>
-
-                            Madurai,
-                            Tamil Nadu,
-                            India
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="contact-item">
-
-                    <i class="fab fa-github"></i>
-
-                    <div>
-
-                        <h4>GitHub</h4>
-
-                        <a href="https://github.com/bhavithiransofficial-jp"
-                           target="_blank">
-
-                            github.com/bhavithiransofficial-jp
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="contact-item">
-
-                    <i class="fab fa-linkedin"></i>
-
-                    <div>
-
-                        <h4>LinkedIn</h4>
-
-                        <a href="https://www.linkedin.com/in/bhavithiran-s-1b41192b6"
-                           target="_blank">
-
-                            linkedin.com/in/bhavithiran-s-1b41192b6
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Right Side -->
-
-            <div class="contact-card">
-
-                <h3>
-
-                    Resume
-
-                </h3>
-
-                <p>
-
-                    Download my latest resume for detailed
-                    academic qualifications,
-                    technical skills,
-                    certifications and project experience.
-
-                </p>
-
-                <a href="documents/Resume.pdf"
-                   download
-                   class="btn primary-btn">
-
-                    <i class="fas fa-download"></i>
-
-                    Download Resume
-
-                </a>
-
-                <hr>
-
-                <h3>
-
-                    Areas of Interest
-
-                </h3>
-
-                <div class="interest-tags">
-
-                    <span>Machine Learning</span>
-
-                    <span>Artificial Intelligence</span>
-
-                    <span>Cloud Computing</span>
-
-                    <span>Software Engineering</span>
-
-                    <span>Python</span>
-
-                    <span>Problem Solving</span>
-
-                    <span>Data Analytics</span>
-
-                    <span>MLOps</span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- ========================= -->
-    <!-- Footer -->
-    <!-- ========================= -->
-
-    <footer>
-
-        <div class="footer-content">
-
-            <h2>
-
-                Bhavithiran S
-
-            </h2>
-
-            <p>
-
-                MCA Student • Machine Learning Enthusiast •
-                Aspiring Software Engineer
-
-            </p>
-
-            <div class="footer-social">
-
-                <a href="mailto:bhavithiransofficial@gmail.com">
-
-                    <i class="fas fa-envelope"></i>
-
-                </a>
-
-                <a href="https://github.com/bhavithiransofficial-jp"
-                   target="_blank">
-
-                    <i class="fab fa-github"></i>
-
-                </a>
-
-                <a href="https://www.linkedin.com/in/bhavithiran-s-1b41192b6"
-                   target="_blank">
-
-                    <i class="fab fa-linkedin"></i>
-
-                </a>
-
-            </div>
-
-            <p class="copyright">
-
-                © 2026 Bhavithiran S.
-                All Rights Reserved.
-
-            </p>
-
-        </div>
-
-    </footer>
-
-    <!-- Scroll to Top -->
-
-    <button id="scrollTop">
-
-        <i class="fas fa-arrow-up"></i>
-
-    </button>
-
-    <script src="script.js"></script>
-
+    </div>
+</footer>
+
+<script src="faq.js"></script>
+<script src="script.js"></script>
 </body>
-
 </html>
